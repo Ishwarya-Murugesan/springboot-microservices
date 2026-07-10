@@ -1,4 +1,3 @@
-
 package com.example.product_service.entity;
 
 import jakarta.persistence.*;
@@ -14,10 +13,15 @@ public class Product {
 
     private double price;
 
+    // Default Constructor (Required by JPA)
+    public Product() {
+    }
+
+    // Parameterized Constructor
     public Product(Long id, String name, double price) {
-        this.id=id;
-        this.name=name;
-        this.price=price;
+        this.id = id;
+        this.name = name;
+        this.price = price;
     }
 
     public Long getId() {
@@ -25,7 +29,7 @@ public class Product {
     }
 
     public void setId(Long id) {
-        this.id=id;
+        this.id = id;
     }
 
     public String getName() {
@@ -33,7 +37,7 @@ public class Product {
     }
 
     public void setName(String name) {
-        this.name=name;
+        this.name = name;
     }
 
     public double getPrice() {
@@ -41,6 +45,6 @@ public class Product {
     }
 
     public void setPrice(double price) {
-        this.price=price;
+        this.price = price;
     }
 }
